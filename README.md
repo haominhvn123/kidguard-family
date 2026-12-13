@@ -7,7 +7,7 @@
 **Ứng dụng Quản lý Thời gian Xem Tivi / Máy tính bảng & Đố vui Học tập cho Trẻ em**  
 *Phát triển bởi **Nguyễn Minh Hảo** (© 2026)*
 
-[![Phiên bản](https://img.shields.io/badge/Phiên_bản-v2.9.1-0284c7?style=flat-square)](https://github.com/haominhvn123/kidguard-family/releases/latest)
+[![Phiên bản](https://img.shields.io/badge/Phiên_bản-v2.9.2-0284c7?style=flat-square)](https://github.com/haominhvn123/kidguard-family/releases/latest)
 [![Hỗ trợ](https://img.shields.io/badge/Thiết_bị-Android_TV_%7C_TV_Box_%7C_Máy_tính_bảng_%7C_Điện_thoại-059669?style=flat-square)](#tai-va-cai-dat)
 [![Cập nhật](https://img.shields.io/badge/Cập_nhật-Tự_động_OTA-4f46e5?style=flat-square)](#cap-nhat-phien-ban-moi)
 
