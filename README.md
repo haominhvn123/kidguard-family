@@ -41,6 +41,8 @@ Hệ thống gồm **2 ứng dụng** cài đặt tương ứng cho thiết bị
 2. **Trên Điện thoại Bố/Mẹ:** Cài **`KidGuard-Parent.apk`**, mở ứng dụng bấm **Quét Wi-Fi** hoặc **Quét mã QR** đang hiển thị trên Tivi để tự động kết nối.
 3. **Thiết lập cho bé:** Đặt tên bé, chọn nhóm tuổi câu hỏi, chỉnh số phút xem mỗi ngày và đặt Mã PIN riêng của bố mẹ → **Hoàn tất!**
 
+> 💡 *Lưu ý nhỏ khi cài đặt ngoài CH Play: Nếu điện thoại đang cài bản thử nghiệm cũ (trước v2.9), hãy gỡ bản cũ 1 lần trước khi cài bản chính thức; nếu Android hiện thông báo xác nhận ứng dụng mới ngoài CH Play, bấm **"Chi tiết khác (More details)" → "Vẫn cài đặt (Install anyway)"**.*
+
 ---
 
 <a id="cap-nhat-phien-ban-moi"></a>
