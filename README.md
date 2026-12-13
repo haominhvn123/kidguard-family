@@ -7,7 +7,7 @@
 **Ứng dụng Quản lý Thời gian Xem Tivi / Máy tính bảng & Đố vui Học tập cho Trẻ em**  
 *Phát triển bởi **Nguyễn Minh Hảo** (© 2026)*
 
-[![Phiên bản](https://img.shields.io/badge/Phiên_bản-v2.9.3-0284c7?style=flat-square)](https://github.com/haominhvn123/kidguard-family/releases/latest)
+[![Phiên bản](https://img.shields.io/badge/Phiên_bản-v3.0.0-0284c7?style=flat-square)](https://github.com/haominhvn123/kidguard-family/releases/latest)
 [![Hỗ trợ](https://img.shields.io/badge/Thiết_bị-Android_TV_%7C_TV_Box_%7C_Máy_tính_bảng_%7C_Điện_thoại-059669?style=flat-square)](#tai-va-cai-dat)
 [![Cập nhật](https://img.shields.io/badge/Cập_nhật-Tự_động_OTA-4f46e5?style=flat-square)](#cap-nhat-phien-ban-moi)
 
@@ -21,7 +21,7 @@
 
 - ⏰ **Giới hạn thời gian xem hợp lý mỗi ngày:** Tự động đếm giờ các ứng dụng giải trí, nhắc bé nghỉ mắt định kỳ và khóa giờ đi ngủ. Các ứng dụng học tập được miễn tính giờ.
 - 🧠 **Học mà chơi — Trả lời đố vui nhận giờ thưởng:** Khi hết giờ xem, bé trả lời các câu hỏi kiến thức minh họa có giọng đọc tiếng Việt – tiếng Anh theo đúng lứa tuổi (Mầm non → Tiểu học) để nhận thêm phút xem và tích Sao đổi quà.
-- 👨‍👩‍👧 **Tiện lợi cho Tivi dùng chung cả gia đình:** Có **Chế độ Người lớn** chuyển đổi nhanh ngay trên điều khiển Tivi (ấn 2 lần nút `HOME`) để người lớn sử dụng thoải mái mà vẫn giữ nguyên thời gian còn lại của bé.
+- 👨‍👩‍👧 **Tiện lợi cho Tivi dùng chung cả gia đình:** Có **Chế độ Người lớn** chuyển đổi nhanh ngay trên điều khiển Tivi (tùy biến theo nhiều loại Remote: nhịp phím Âm lượng, Tắt tiếng 2 lần, nút Home hoặc học phím trực tiếp) để người lớn sử dụng thoải mái mà vẫn giữ nguyên thời gian còn lại của bé.
 - 🛡️ **Bảo vệ & Kết nối gia đình:** Lọc nội dung tìm kiếm không an toàn, cho phép bé bấm nút xin phép bố mẹ thêm giờ từ xa, gửi lời nhắn nhắc nhở lên màn hình Tivi và quản lý tập trung nhiều thiết bị trong nhà từ điện thoại bố mẹ.
 
 ---
